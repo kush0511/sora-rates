@@ -1,0 +1,44 @@
+[
+  {
+    "date": "08 Mar 2026",
+    "sora": 3.42,
+    "sora1m": 3.40,
+    "sora3m": 3.43
+  },
+  {
+    "date": "07 Mar 2026",
+    "sora": 3.41,
+    "sora1m": 3.40,
+    "sora3m": 3.44
+  },
+  {
+    "date": "06 Mar 2026",
+    "sora": 3.45,
+    "sora1m": 3.39,
+    "sora3m": 3.45
+  },
+  {
+    "date": "05 Mar 2026",
+    "sora": 3.42,
+    "sora1m": 3.38,
+    "sora3m": 3.45
+  },
+  {
+    "date": "04 Mar 2026",
+    "sora": 3.39,
+    "sora1m": 3.38,
+    "sora3m": 3.46
+  },
+  {
+    "date": "03 Mar 2026",
+    "sora": 3.38,
+    "sora1m": 3.37,
+    "sora3m": 3.46
+  },
+  {
+    "date": "02 Mar 2026",
+    "sora": 3.40,
+    "sora1m": 3.37,
+    "sora3m": 3.47
+  }
+]

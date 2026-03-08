@@ -285,50 +285,7 @@ body {
     position: relative;
 }
 
-/* ══════════════════════════════
-   Stats Row
-   ══════════════════════════════ */
-.stats-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.6rem;
-    animation: fadeUp 0.5s 0.3s ease both;
-}
 
-.stat-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    padding: 0.7rem 0.6rem;
-    text-align: center;
-    transition: border-color 0.25s;
-}
-
-.stat-card:hover {
-    border-color: rgba(255, 255, 255, 0.1);
-}
-
-.stat-label {
-    font-size: 0.58rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--dim);
-    margin-bottom: 0.25rem;
-}
-
-.stat-val {
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: #fff;
-    font-variant-numeric: tabular-nums;
-}
-
-.stat-sub {
-    font-size: 0.55rem;
-    color: var(--dim);
-    margin-top: 0.15rem;
-}
 
 /* ══════════════════════════════
    Table
@@ -500,26 +457,7 @@ tbody tr:hover td {
         padding: 0.5rem 0.25rem 0.25rem;
     }
 
-    .stats-row {
-        grid-template-columns: repeat(4, 1fr);
-        gap: 0.4rem;
-    }
 
-    .stat-card {
-        padding: 0.55rem 0.35rem;
-    }
-
-    .stat-val {
-        font-size: 0.95rem;
-    }
-
-    .stat-label {
-        font-size: 0.52rem;
-    }
-
-    .stat-sub {
-        font-size: 0.5rem;
-    }
 
     .panel-bar {
         padding: 0.7rem 0.75rem;

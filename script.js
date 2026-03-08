@@ -91,17 +91,7 @@ function animateValue(el, target) {
     requestAnimationFrame(step);
 }
 
-// ── Stats Row ───────────────────────
-function renderStats(data) {
-    const m3 = data.map(d => d.sora3m);
-    const high = Math.max(...m3);
-    const low = Math.min(...m3);
-    const avg = m3.reduce((a, b) => a + b, 0) / m3.length;
 
-    $("statHigh").textContent = high.toFixed(4) + "%";
-    $("statLow").textContent = low.toFixed(4) + "%";
-    $("statAvg").textContent = avg.toFixed(4) + "%";
-}
 
 // ── Chart ───────────────────────────
 function renderChart(data) {
@@ -248,7 +238,7 @@ async function main() {
 
         renderHero(allData);
         renderChart(allData);
-        renderStats(allData);
+
         renderTable(allData);
     } catch (err) {
         console.error(err);
